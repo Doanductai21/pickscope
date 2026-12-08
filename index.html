@@ -1,0 +1,461 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PickScope | Nhật ký dự đoán</title><style>
+:root{--nav:#092637;--ink:#102c3d;--mut:#647684;--line:#e1e7eb;--cyan:#0088ad;--pale:#e3f5fa;--bg:#f4f6f7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button,select{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #1da5c3;outline-offset:2px}header{background:var(--nav);color:white;padding:18px max(24px,calc((100vw - 1360px)/2));display:flex;align-items:center;gap:40px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:24px;letter-spacing:-1px}.mark{width:33px;height:33px;border-radius:9px;background:#1aa4c3;display:grid;place-items:center;color:white;font-size:22px}.brand b{color:#65d9ed}nav{display:flex;gap:24px;font-size:14px}nav span{color:#c2d6df}nav strong{color:#79d9ef}.wrap{max-width:1400px;margin:auto;padding:24px 24px 52px}.crumb{font-size:12px;color:var(--mut);margin:0 0 17px}.sports{display:flex;gap:9px;overflow:auto;padding:0 0 10px}.sports button,.date button{white-space:nowrap;background:white;border:1px solid var(--line);border-radius:9px;color:var(--ink);padding:11px 17px;font-weight:700}.sports button.active{background:var(--nav);color:white;border-color:var(--nav)}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:14px 0 12px}h1{font-size:31px;letter-spacing:-1px;line-height:1.2;margin:0 0 5px}.sub,.mut{color:var(--mut);font-size:13px}.refresh{background:#007da3;border:0;color:white;border-radius:8px;padding:10px 15px;font-weight:700}.refresh:disabled{opacity:.5;cursor:default}.date{display:grid;grid-template-columns:repeat(6,minmax(91px,1fr));gap:7px;overflow:auto;margin-bottom:16px}.date button{text-align:left;padding:10px 13px;font-size:13px;min-width:91px}.date button b{display:block;font-size:17px}.date button.active{background:var(--pale);border:1px solid #51bad2;color:#065f7a}.date button small{color:var(--mut);font-weight:500}.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 16px;flex-wrap:wrap}.seg{display:flex;gap:4px;background:#e8edf0;border-radius:8px;padding:3px}.seg button{border:0;background:none;color:var(--mut);font-size:13px;padding:7px 10px;border-radius:6px}.seg button.active{background:white;color:var(--ink);font-weight:700;box-shadow:0 1px 3px #1232}.notice{background:#fff;border:1px solid var(--line);border-left:4px solid #27a4bd;border-radius:8px;padding:10px 13px;font-size:13px;color:#4e6474;margin:0 0 16px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:16px}.stat{background:white;border:1px solid var(--line);border-radius:10px;padding:12px 15px}.stat span{font-size:12px;color:var(--mut)}.stat b{display:block;font-size:25px;line-height:1.2}.layout{display:grid;grid-template-columns:minmax(0,1fr) 275px;gap:20px;align-items:start}.section{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.section h2{font-size:20px;margin:0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 2px 5px #18374506}.author{display:flex;align-items:center;gap:9px;padding:13px 14px;border-bottom:1px solid var(--line);font-weight:750;font-size:13px}.avatar{flex:none;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:#dfedf2;color:#12546d;font-size:11px}.rating{margin-left:auto;color:#a56b0c;white-space:nowrap;font-size:14px;letter-spacing:-1px}.body{padding:15px}.meta{display:flex;justify-content:space-between;gap:8px;color:var(--mut);font-size:11px;font-weight:650;margin-bottom:12px}.teams{display:grid;gap:7px;font-size:17px;font-weight:780;line-height:1.25;min-height:64px}.team{display:flex;gap:8px;align-items:center}.team i{font-style:normal;flex:none;width:26px;height:26px;display:grid;place-items:center;border:1px solid #e1e8ec;border-radius:50%;font-size:9px;color:#37657b;background:#f3f8fa}.pick{margin:14px 0 10px;padding:12px 10px;border:1px solid #8cbcc7;background:#f7fbfc;border-radius:8px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800}.odds{font-size:13px;color:#405869;white-space:nowrap}.chips{display:flex;gap:5px;flex-wrap:wrap}.chip{background:#e8f5f8;border-radius:5px;padding:4px 8px;font-size:11px;font-weight:650;color:#18627b}.result{margin-top:12px;border-top:1px solid var(--line);padding-top:11px;font-size:12px;display:flex;gap:7px;align-items:flex-start}.pill{font-size:11px;font-weight:800;padding:4px 7px;border-radius:5px;white-space:nowrap;background:#edf0f2;color:#526673}.WIN{background:#e0f3e8;color:#137247}.LOSS{background:#fce8e8;color:#ac3030}.PENDING{background:#fff1d9;color:#8d6010}.UNKNOWN{background:#edf0f2;color:#526673}.links{display:flex;justify-content:space-between;gap:8px;margin-top:12px;font-size:12px}.links a{color:#007c9f;text-decoration:none;font-weight:650}.links a:hover{text-decoration:underline}aside{background:white;border:1px solid var(--line);border-radius:12px;padding:16px;position:sticky;top:12px}.filterhead{display:flex;justify-content:space-between;align-items:center}aside h2{font-size:17px;margin:0}.clear{border:0;background:none;color:var(--cyan);font-size:12px;font-weight:700;padding:5px}label.field{display:block;color:#17667e;font-size:11px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;margin:17px 0 6px}input,select{width:100%;border:1px solid #dce4e8;padding:9px 10px;border-radius:7px;background:#f8fafb;color:var(--ink);font-size:13px}.empty{grid-column:1/-1;text-align:center;padding:42px 18px;border:1px dashed #ccd8de;border-radius:10px;background:#fff;color:var(--mut)}.empty b{display:block;color:var(--ink);font-size:18px;margin-bottom:8px}footer{margin-top:25px;font-size:12px;color:var(--mut)}.error{color:#a22b2b} @media(max-width:1050px){.layout{grid-template-columns:minmax(0,1fr) 240px}.cards{grid-template-columns:1fr}}@media(max-width:720px){header{padding:13px 16px;gap:10px}nav{display:none}.wrap{padding:16px 12px}.layout{display:flex;flex-direction:column}.layout>main,.layout>aside{width:100%}aside{order:-1;position:static;padding:12px}aside .fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}label.field{margin:7px 0 3px}.top{align-items:flex-start}h1{font-size:25px}.date{grid-template-columns:repeat(6,95px)}.stats{gap:5px}.stat{padding:9px}.stat b{font-size:21px}.stat span{font-size:10px}.refresh{font-size:12px;white-space:nowrap}.cards{grid-template-columns:1fr}}
+</style></head><body><header><div class="brand"><span class="mark">↗</span>Pick<b>Scope</b></div><nav><strong>Expert Picks</strong><span>Nhật ký dự đoán</span></nav></header><div class="wrap"><p class="crumb">Trang chủ &nbsp;/&nbsp; Theo dõi dự đoán</p><div id="sports" class="sports"></div><div class="top"><div><h1>Expert Picks</h1><div class="sub">Theo dõi nhận định chuyên gia và kết quả đã xác minh.</div></div><button class="refresh" id="refresh">⟳ Cập nhật</button></div><div class="bar"><div class="seg"><button id="published" class="active">Ngày đăng pick</button><button id="matchday">Ngày thi đấu</button></div><span class="mut" id="stamp"></span></div><div id="days" class="date"></div><div class="notice" id="notice"></div><div class="stats" id="stats"></div><div class="layout"><main><div class="section"><h2 id="heading">Danh sách picks</h2><span class="mut" id="count"></span></div><div class="cards" id="cards"></div></main><aside><div class="filterhead"><h2>Bộ lọc</h2><button class="clear" id="clear">Xóa tất cả</button></div><div class="fields"><div><label class="field" for="search">Tìm kiếm</label><input id="search" placeholder="Trận đấu, chuyên gia…"></div><div><label class="field" for="expert">Chuyên gia</label><select id="expert"></select></div><div><label class="field" for="market">Loại dự đoán</label><select id="market"><option value="">Tất cả</option><option value="moneyline">Moneyline</option><option value="spread">Spread</option><option value="total">Tổng điểm</option><option value="team-total">Tổng điểm đội</option><option value="other">Khác</option></select></div><div><label class="field" for="rating">Mức tin cậy</label><select id="rating"><option value="">Tất cả</option><option value="5">5 sao</option><option value="4">4 sao</option><option value="3">3 sao</option><option value="2">2 sao</option><option value="1">1 sao</option></select></div><div><label class="field" for="outcome">Kết quả</label><select id="outcome"><option value="">Tất cả</option><option value="WIN">Đúng</option><option value="LOSS">Sai</option><option value="PUSH">Hòa / hoàn tiền</option><option value="VOID">Hủy</option><option value="PENDING">Chưa có kết quả</option><option value="UNKNOWN">Chưa xác minh</option></select></div><div><label class="field" for="sort">Sắp xếp</label><select id="sort"><option value="time">Giờ thi đấu</option><option value="new">Mới đăng</option><option value="rating">Số sao giảm dần</option></select></div></div></aside></div><footer>PickScope · Nguồn dự đoán: Pickswise / Apify. Kết quả: API Ninjas hoặc nguồn chính thức được ghi trên thẻ. Số sao là đánh giá của chuyên gia, không phải xác suất thắng. Lịch sử chưa đầy đủ; không dùng dữ liệu này làm cam kết kết quả.</footer></div>
+<script id="snapshot" type="application/json">{
+  "updatedAt": "2026-12-08T15:20:10.879Z",
+  "items": [
+    {
+      "id": 5803,
+      "league": "UFC",
+      "event": "Gabriel Santos vs Luke Riley",
+      "startsAt": "2026-12-05T15:00:00Z",
+      "author": "Matthew Lowrimore",
+      "selection": "Moneyline - Luke Riley",
+      "rating": 3,
+      "odds": -130,
+      "market": "moneyline",
+      "url": "https://www.pickswise.com/ufc/games/gabriel-santos-luke-riley-ufc-2026-12-05-1000/picks",
+      "createdAt": "2026-12-03T23:29:05Z",
+      "home": "Gabriel Santos",
+      "away": "Luke Riley",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "WIN",
+        "detail": "Luke Riley thắng bằng quyết định đồng thuận",
+        "source": "UFC – kết quả chính thức",
+        "url": "https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov",
+        "manual": true
+      }
+    },
+    {
+      "id": 5805,
+      "league": "UFC",
+      "event": "Akbar Abdullaev vs Mairon Santos",
+      "startsAt": "2026-12-05T18:00:00Z",
+      "author": "Matthew Lowrimore",
+      "selection": "Fight to End by KO/TKO",
+      "rating": 2,
+      "odds": -225,
+      "market": "other",
+      "url": "https://www.pickswise.com/ufc/games/akbar-abdullaev-mairon-santos-ufc-2026-12-05-1300/picks",
+      "createdAt": "2026-12-03T23:35:08Z",
+      "home": "Akbar Abdullaev",
+      "away": "Mairon Santos",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "WIN",
+        "detail": "Mairon Santos thắng KO ở hiệp 2",
+        "source": "UFC – kết quả chính thức",
+        "url": "https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov",
+        "manual": true
+      }
+    },
+    {
+      "id": 5804,
+      "league": "UFC",
+      "event": "Islam Dulatov vs Levan Chokheli",
+      "startsAt": "2026-12-05T18:35:00Z",
+      "author": "Matthew Lowrimore",
+      "selection": "Fight to End in Round 1",
+      "rating": 2,
+      "odds": -135,
+      "market": "other",
+      "url": "https://www.pickswise.com/ufc/games/islam-dulatov-levan-chokheli-ufc-2026-12-05-1335/picks",
+      "createdAt": "2026-12-03T23:32:12Z",
+      "home": "Islam Dulatov",
+      "away": "Levan Chokheli",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "LOSS",
+        "detail": "Levan Chokheli thắng bằng quyết định không đồng thuận sau 3 hiệp",
+        "source": "UFC – kết quả chính thức",
+        "url": "https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov",
+        "manual": true
+      }
+    },
+    {
+      "id": 5933,
+      "league": "Champions League",
+      "event": "Manchester United vs RB Leipzig",
+      "startsAt": "2026-12-08T20:00:00Z",
+      "author": "Estevão Maximo",
+      "selection": "3-Way ML - Manchester United",
+      "rating": 3,
+      "odds": 102,
+      "market": "other",
+      "url": "https://www.pickswise.com/champions-league/games/manchester-united-rb-leipzig-champions-league-2026-12-08-1500/picks",
+      "createdAt": "2026-12-07T17:23:11Z",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5937,
+      "league": "Champions League",
+      "event": "FC Barcelona vs Manchester City",
+      "startsAt": "2026-12-08T20:00:00Z",
+      "author": "Estevão Maximo",
+      "selection": "Over 3.5",
+      "rating": 3,
+      "odds": -120,
+      "market": "total",
+      "url": "https://www.pickswise.com/champions-league/games/fc-barcelona-manchester-city-champions-league-2026-12-08-1500/picks",
+      "createdAt": "2026-12-07T17:48:17Z",
+      "home": "FC Barcelona",
+      "away": "Manchester City",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5938,
+      "league": "Champions League",
+      "event": "Aston Villa vs Paris Saint-Germain",
+      "startsAt": "2026-12-08T20:00:00Z",
+      "author": "Estevão Maximo",
+      "selection": "Over 3",
+      "rating": 3,
+      "odds": -137,
+      "market": "total",
+      "url": "https://www.pickswise.com/champions-league/games/aston-villa-paris-saint-germain-champions-league-2026-12-08-1500/picks",
+      "createdAt": "2026-12-07T18:15:22Z",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5940,
+      "league": "Champions League",
+      "event": "SSC Napoli vs Club Brugge KV",
+      "startsAt": "2026-12-08T20:00:00Z",
+      "author": "Estevão Maximo",
+      "selection": "Double Chance - Club Brugge KV or Draw",
+      "rating": 2,
+      "odds": 103,
+      "market": "other",
+      "url": "https://www.pickswise.com/champions-league/games/ssc-napoli-club-brugge-kv-champions-league-2026-12-08-1500/picks",
+      "createdAt": "2026-12-07T18:55:36Z",
+      "home": "SSC Napoli",
+      "away": "Club Brugge KV",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5949,
+      "league": "College Basketball",
+      "event": "Alabama Crimson Tide vs Houston Cougars",
+      "startsAt": "2026-12-08T23:30:00Z",
+      "author": "Sam Avellone",
+      "selection": "Houston Cougars Over 84.5",
+      "rating": 5,
+      "odds": -115,
+      "market": "team-total",
+      "url": "https://www.pickswise.com/college-basketball/games/alabama-crimson-tide-houston-cougars-college-basketball-2026-12-08-1830/picks",
+      "createdAt": "2026-12-08T02:15:07Z",
+      "home": "Alabama Crimson Tide",
+      "away": "Houston Cougars",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5961,
+      "league": "NBA",
+      "event": "Atlanta Hawks vs Boston Celtics",
+      "startsAt": "2026-12-09T00:00:00Z",
+      "author": "Napier Montgomery",
+      "selection": "Moneyline - Atlanta Hawks",
+      "rating": 3,
+      "odds": 164,
+      "market": "moneyline",
+      "url": "https://www.pickswise.com/nba/games/atlanta-hawks-boston-celtics-nba-2026-12-08-1900/picks",
+      "createdAt": "2026-12-08T09:49:23Z",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5956,
+      "league": "NHL",
+      "event": "Winnipeg Jets vs Philadelphia Flyers",
+      "startsAt": "2026-12-09T00:00:00Z",
+      "author": "Tyler Mortimer",
+      "selection": "Moneyline - Winnipeg Jets",
+      "rating": 3,
+      "odds": -143,
+      "market": "moneyline",
+      "url": "https://www.pickswise.com/nhl/games/winnipeg-jets-philadelphia-flyers-nhl-2026-12-08-1900/picks",
+      "createdAt": "2026-12-08T06:13:13Z",
+      "home": "Winnipeg Jets",
+      "away": "Philadelphia Flyers",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5959,
+      "league": "College Basketball",
+      "event": "Connecticut Huskies vs Mississippi Valley State Delta Devils",
+      "startsAt": "2026-12-09T00:00:00Z",
+      "author": "Napier Montgomery",
+      "selection": "Spread - Mississippi Valley State Delta Devils +43.5",
+      "rating": 4,
+      "odds": -110,
+      "market": "spread",
+      "url": "https://www.pickswise.com/college-basketball/games/connecticut-huskies-mississippi-valley-state-delta-devils-college-basketball-2026-12-08-1900/picks",
+      "createdAt": "2026-12-08T09:26:10Z",
+      "home": "Connecticut Huskies",
+      "away": "Mississippi Valley State Delta Devils",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5960,
+      "league": "College Basketball",
+      "event": "Minnesota vs Illinois Fighting Illini",
+      "startsAt": "2026-12-09T00:00:00Z",
+      "author": "Napier Montgomery",
+      "selection": "Over 161.5",
+      "rating": 4,
+      "odds": -110,
+      "market": "total",
+      "url": "https://www.pickswise.com/college-basketball/games/minnesota-illinois-fighting-illini-college-basketball-2026-12-08-1900/picks",
+      "createdAt": "2026-12-08T09:34:58Z",
+      "home": "Minnesota",
+      "away": "Illinois Fighting Illini",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5957,
+      "league": "NHL",
+      "event": "Pittsburgh Penguins vs Chicago Blackhawks",
+      "startsAt": "2026-12-09T00:30:00Z",
+      "author": "Tyler Mortimer",
+      "selection": "3-Way ML - Pittsburgh Penguins",
+      "rating": 5,
+      "odds": -135,
+      "market": "other",
+      "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-chicago-blackhawks-nhl-2026-12-08-1930/picks",
+      "createdAt": "2026-12-08T06:16:21Z",
+      "home": "Pittsburgh Penguins",
+      "away": "Chicago Blackhawks",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5962,
+      "league": "College Basketball",
+      "event": "Kentucky Wildcats vs Bryant University",
+      "startsAt": "2026-12-09T00:30:00Z",
+      "author": "Jason Fragomeni",
+      "selection": "Spread - Kentucky Wildcats -24.5",
+      "rating": 3,
+      "odds": -110,
+      "market": "spread",
+      "url": "https://www.pickswise.com/college-basketball/games/kentucky-wildcats-bryant-university-college-basketball-2026-12-08-1930/picks",
+      "createdAt": "2026-12-08T12:21:59Z",
+      "home": "Kentucky Wildcats",
+      "away": "Bryant University",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5951,
+      "league": "NHL",
+      "event": "Minnesota Wild vs Edmonton Oilers",
+      "startsAt": "2026-12-09T01:00:00Z",
+      "author": "Jon Yaremko",
+      "selection": "Over 6.5",
+      "rating": 3,
+      "odds": 115,
+      "market": "total",
+      "url": "https://www.pickswise.com/nhl/games/minnesota-wild-edmonton-oilers-nhl-2026-12-08-2000/picks",
+      "createdAt": "2026-12-08T03:32:43Z",
+      "home": "Minnesota Wild",
+      "away": "Edmonton Oilers",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5953,
+      "league": "NHL",
+      "event": "St. Louis Blues vs Colorado Avalanche",
+      "startsAt": "2026-12-09T01:00:00Z",
+      "author": "Connor Grootenhuis",
+      "selection": "Over 6",
+      "rating": 3,
+      "odds": -104,
+      "market": "total",
+      "url": "https://www.pickswise.com/nhl/games/st-louis-blues-colorado-avalanche-nhl-2026-12-08-2000/picks",
+      "createdAt": "2026-12-08T05:06:47Z",
+      "home": "St. Louis Blues",
+      "away": "Colorado Avalanche",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5954,
+      "league": "NHL",
+      "event": "Calgary Flames vs Nashville Predators",
+      "startsAt": "2026-12-09T01:00:00Z",
+      "author": "Connor Grootenhuis",
+      "selection": "Moneyline - Calgary Flames",
+      "rating": 3,
+      "odds": 130,
+      "market": "moneyline",
+      "url": "https://www.pickswise.com/nhl/games/calgary-flames-nashville-predators-nhl-2026-12-08-2000/picks",
+      "createdAt": "2026-12-08T05:27:25Z",
+      "home": "Calgary Flames",
+      "away": "Nashville Predators",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5952,
+      "league": "College Basketball",
+      "event": "Wisconsin Badgers vs Purdue Boilermakers",
+      "startsAt": "2026-12-09T02:00:00Z",
+      "author": "Robby Nardini",
+      "selection": "Under 139.5",
+      "rating": 3,
+      "odds": -113,
+      "market": "total",
+      "url": "https://www.pickswise.com/college-basketball/games/wisconsin-badgers-purdue-boilermakers-college-basketball-2026-12-08-2100/picks",
+      "createdAt": "2026-12-08T04:06:25Z",
+      "home": "Wisconsin Badgers",
+      "away": "Purdue Boilermakers",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5966,
+      "league": "College Basketball",
+      "event": "DePaul vs Maine Black Bears",
+      "startsAt": "2026-12-09T02:00:00Z",
+      "author": "Joe Williams",
+      "selection": "Under 132.5",
+      "rating": 3,
+      "odds": -108,
+      "market": "total",
+      "url": "https://www.pickswise.com/college-basketball/games/depaul-maine-black-bears-college-basketball-2026-12-08-2100/picks",
+      "createdAt": "2026-12-08T14:53:33Z",
+      "home": "DePaul",
+      "away": "Maine Black Bears",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5955,
+      "league": "College Basketball",
+      "event": "San Diego Toreros vs USC",
+      "startsAt": "2026-12-09T02:30:00Z",
+      "author": "Chad Hartsock",
+      "selection": "Spread - USC -10.5",
+      "rating": 3,
+      "odds": -115,
+      "market": "spread",
+      "url": "https://www.pickswise.com/college-basketball/games/san-diego-toreros-usc-college-basketball-2026-12-08-2130/picks",
+      "createdAt": "2026-12-08T05:54:33Z",
+      "home": "San Diego Toreros",
+      "away": "USC",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5946,
+      "league": "NBA",
+      "event": "Memphis Grizzlies vs San Antonio Spurs",
+      "startsAt": "2026-12-09T02:30:00Z",
+      "author": "Aaron Taylor",
+      "selection": "Over 219.5",
+      "rating": 4,
+      "odds": -110,
+      "market": "total",
+      "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-san-antonio-spurs-nba-2026-12-08-2130/picks",
+      "createdAt": "2026-12-07T21:44:51Z",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5958,
+      "league": "NHL",
+      "event": "San Jose Sharks vs Seattle Kraken",
+      "startsAt": "2026-12-09T03:00:00Z",
+      "author": "Tyler Mortimer",
+      "selection": "Over 6.5",
+      "rating": 5,
+      "odds": -110,
+      "market": "total",
+      "url": "https://www.pickswise.com/nhl/games/san-jose-sharks-seattle-kraken-nhl-2026-12-08-2200/picks",
+      "createdAt": "2026-12-08T06:20:33Z",
+      "home": "San Jose Sharks",
+      "away": "Seattle Kraken",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    }
+  ],
+  "notes": []
+}</script><script>
+'use strict';const $=id=>document.getElementById(id);let data=JSON.parse($('snapshot').textContent),online=false,league='',mode='createdAt',day='',notice='';const zone='Asia/Ho_Chi_Minh',fmt=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}),time=new Intl.DateTimeFormat('vi-VN',{timeZone:zone,hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit'});const dateKey=s=>s&&Number.isFinite(Date.parse(s))?fmt.format(new Date(s)):'';const shift=(s,n)=>{const d=new Date(s+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};const anchor=()=>dateKey(online?new Date().toISOString():data.updatedAt);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const safe=s=>{try{const u=new URL(s);return u.protocol==='https:'?esc(u.href):'#'}catch{return '#'}};const marketNames={moneyline:'Moneyline',spread:'Spread',total:'Tổng điểm', 'team-total':'Tổng điểm đội',other:'Khác','player-prop':'Cầu thủ'};const labels={WIN:'ĐÚNG',LOSS:'SAI',PUSH:'HÒA',VOID:'HỦY',PENDING:'CHỜ',UNKNOWN:'CHƯA XÁC MINH'};const leagues=['NBA','NFL','NHL','College Basketball','Champions League','UFC'];const leagueLabel={'College Basketball':'NCAAB','Champions League':'UCL'};const initials=s=>String(s||'?').split(/\s+/).filter(Boolean).map(x=>x[0]).slice(0,2).join('').toUpperCase();const state=x=>{let r=x.result?.state||'UNKNOWN';if(r==='PENDING'&&Date.parse(x.startsAt)<Date.parse(online?new Date().toISOString():data.updatedAt))r='UNKNOWN';return labels[r]?r:'UNKNOWN'};function options(){const prior=$('expert').value;const names=[...new Set(data.items.map(x=>x.author).filter(Boolean))].sort();$('expert').innerHTML='<option value="">Tất cả chuyên gia</option>'+names.map(x=>`<option>${esc(x)}</option>`).join('');$('expert').value=names.includes(prior)?prior:''}function btn(txt,active,fn,parent){const b=document.createElement('button');b.className=active?'active':'';b.innerHTML=txt;b.onclick=fn;parent.append(b)}function render(){if(!day)day=anchor();$('sports').replaceChildren();['',...new Set([...leagues,...data.items.map(x=>x.league).filter(Boolean)])].forEach(l=>btn(esc(leagueLabel[l]||l||'Tất cả giải đấu'),league===l,()=>{league=l;render()},$('sports')));$('days').replaceChildren();for(let i=0;i<6;i++){const d=shift(anchor(),-i),n=data.items.filter(x=>(!league||x.league===league)&&dateKey(x[mode])===d).length;btn(`${i===0?'Hôm nay':i===1?'Hôm qua':`-${i} ngày`}<b>${d.slice(8)}/${d.slice(5,7)}</b><small>${n?n+' picks':'Chưa có dữ liệu'}</small>`,day===d,()=>{day=d;render()},$('days'))} $('published').classList.toggle('active',mode==='createdAt');$('matchday').classList.toggle('active',mode==='startsAt');$('stamp').textContent=`GMT+7 · ${online?'Máy chủ':'Bản lưu'} ${time.format(new Date(data.updatedAt))}`;const all=data.items.filter(x=>(!league||x.league===league)&&dateKey(x[mode])===day);const q=$('search').value.trim().toLowerCase();const filtered=all.filter(x=>(!q||[x.event,x.author,x.selection].join(' ').toLowerCase().includes(q))&&(!$('expert').value||x.author===$('expert').value)&&(!$('market').value||x.market===$('market').value)&&(!$('rating').value||String(x.rating)===$('rating').value)&&(!$('outcome').value||state(x)===$('outcome').value));filtered.sort((a,b)=>$('sort').value==='rating'?b.rating-a.rating:$('sort').value==='new'?Date.parse(b.createdAt)-Date.parse(a.createdAt):Date.parse(a.startsAt)-Date.parse(b.startsAt));const counts=['WIN','LOSS'].map(r=>all.filter(x=>state(x)===r).length);$('stats').innerHTML=[['Picks',all.length],['Đúng',counts[0]],['Sai',counts[1]],['Chưa xác minh / chờ',all.filter(x=>['UNKNOWN','PENDING'].includes(state(x))).length]].map(([l,n])=>`<div class="stat"><span>${l}</span><b>${n}</b></div>`).join('');$('notice').textContent=notice||`${online?'Dữ liệu lưu trên máy chủ.':'Đang xem bản dữ liệu ngày 08/12/2026; không tự cập nhật khi mở file.'} Lịch sử từ Apify chưa đầy đủ. Ngày trống không có nghĩa là không có dự đoán.`;$('heading').textContent=`${mode==='createdAt'?'Picks đăng ngày':'Trận thi đấu ngày'} ${day.slice(8)}/${day.slice(5,7)}`;$('count').textContent=`${filtered.length} / ${all.length} picks`;$('cards').innerHTML=filtered.length?filtered.map(x=>{const r=state(x),detail=r==='UNKNOWN'?'Chưa có kết quả đủ tin cậy để đối chiếu.':x.result?.detail||'Chưa có kết quả cuối cùng.',rating=Math.max(0,Math.min(5,Number(x.rating)||0));return `<article class="card"><div class="author"><span class="avatar">${esc(initials(x.author))}</span>${esc(x.author)}<span class="rating" title="${rating}/5 sao">${'★'.repeat(rating)}${'☆'.repeat(5-rating)}</span></div><div class="body"><div class="meta"><span>${esc(leagueLabel[x.league]||x.league)}</span><span>Thi đấu · ${esc(time.format(new Date(x.startsAt)))}</span></div><div class="teams">${[x.home,x.away].map(t=>`<div class="team"><i>${esc(initials(t))}</i>${esc(t)}</div>`).join('')}</div><div class="pick"><span>${esc(x.selection)}</span><span class="odds">${x.odds==null?'—':esc(x.odds>0?'+'+x.odds:x.odds)}</span></div><div class="chips"><span class="chip">${esc(marketNames[x.market]||x.market)}</span><span class="chip">Đăng ${esc(time.format(new Date(x.createdAt)))}</span></div><div class="result"><span class="pill ${r}">${labels[r]}</span><span>${esc(detail)}</span></div><div class="links"><a href="${safe(x.url)}" target="_blank" rel="noopener noreferrer">Nhận định gốc ↗</a>${x.result?.url?`<a href="${safe(x.result.url)}" target="_blank" rel="noopener noreferrer">Nguồn kết quả ↗</a>`:''}</div></div></article>`}).join(''):`<div class="empty"><b>${all.length?'Không có pick khớp bộ lọc':'Chưa thu thập được picks cho ngày này'}</b>${all.length?'Thử thay đổi hoặc xóa bộ lọc.':'Nguồn chưa cung cấp bản ghi trong lịch sử hiện có. Không suy diễn thành 0 picks thực tế.'}</div>`;}
+['search','expert','market','rating','outcome','sort'].forEach(k=>$(k).addEventListener(k==='search'?'input':'change',render));$('clear').onclick=()=>{league='';['search','expert','market','rating','outcome'].forEach(k=>$(k).value='');$('sort').value='time';render()};$('published').onclick=()=>{mode='createdAt';render()};$('matchday').onclick=()=>{mode='startsAt';render()};$('refresh').onclick=async()=>{if(!online){notice='Bản HTML ngoại tuyến. Hãy chạy server.js và cấu hình khóa API để cập nhật.';render();return} $('refresh').disabled=true;notice='Đang lấy dữ liệu. Lần chạy Apify có thể phát sinh phí.';render();try{const r=await fetch('/api/refresh',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});const j=await r.json();if(!r.ok)throw Error(j.error);data=j;notice=(j.notes||[]).join(' ')||'Đã cập nhật và giữ lại các picks đã lưu.';options()}catch(e){notice='Không cập nhật được: '+e.message}finally{$('refresh').disabled=false;render()}};options();render();if(location.protocol.startsWith('http'))fetch('/api/picks').then(r=>{if(!r.ok)throw Error();return r.json()}).then(j=>{if(!Array.isArray(j.items))return;online=true;data=j;day=anchor();options();render()}).catch(()=>{});
+</script></body></html>

@@ -1,0 +1,455 @@
+{
+  "updatedAt": "2026-12-08T15:20:10.879Z",
+  "items": [
+    {
+      "id": 5803,
+      "league": "UFC",
+      "event": "Gabriel Santos vs Luke Riley",
+      "startsAt": "2026-12-05T15:00:00Z",
+      "author": "Matthew Lowrimore",
+      "selection": "Moneyline - Luke Riley",
+      "rating": 3,
+      "odds": -130,
+      "market": "moneyline",
+      "url": "https://www.pickswise.com/ufc/games/gabriel-santos-luke-riley-ufc-2026-12-05-1000/picks",
+      "createdAt": "2026-12-03T23:29:05Z",
+      "home": "Gabriel Santos",
+      "away": "Luke Riley",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "WIN",
+        "detail": "Luke Riley thắng bằng quyết định đồng thuận",
+        "source": "UFC – kết quả chính thức",
+        "url": "https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov",
+        "manual": true
+      }
+    },
+    {
+      "id": 5805,
+      "league": "UFC",
+      "event": "Akbar Abdullaev vs Mairon Santos",
+      "startsAt": "2026-12-05T18:00:00Z",
+      "author": "Matthew Lowrimore",
+      "selection": "Fight to End by KO/TKO",
+      "rating": 2,
+      "odds": -225,
+      "market": "other",
+      "url": "https://www.pickswise.com/ufc/games/akbar-abdullaev-mairon-santos-ufc-2026-12-05-1300/picks",
+      "createdAt": "2026-12-03T23:35:08Z",
+      "home": "Akbar Abdullaev",
+      "away": "Mairon Santos",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "WIN",
+        "detail": "Mairon Santos thắng KO ở hiệp 2",
+        "source": "UFC – kết quả chính thức",
+        "url": "https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov",
+        "manual": true
+      }
+    },
+    {
+      "id": 5804,
+      "league": "UFC",
+      "event": "Islam Dulatov vs Levan Chokheli",
+      "startsAt": "2026-12-05T18:35:00Z",
+      "author": "Matthew Lowrimore",
+      "selection": "Fight to End in Round 1",
+      "rating": 2,
+      "odds": -135,
+      "market": "other",
+      "url": "https://www.pickswise.com/ufc/games/islam-dulatov-levan-chokheli-ufc-2026-12-05-1335/picks",
+      "createdAt": "2026-12-03T23:32:12Z",
+      "home": "Islam Dulatov",
+      "away": "Levan Chokheli",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "LOSS",
+        "detail": "Levan Chokheli thắng bằng quyết định không đồng thuận sau 3 hiệp",
+        "source": "UFC – kết quả chính thức",
+        "url": "https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov",
+        "manual": true
+      }
+    },
+    {
+      "id": 5933,
+      "league": "Champions League",
+      "event": "Manchester United vs RB Leipzig",
+      "startsAt": "2026-12-08T20:00:00Z",
+      "author": "Estevão Maximo",
+      "selection": "3-Way ML - Manchester United",
+      "rating": 3,
+      "odds": 102,
+      "market": "other",
+      "url": "https://www.pickswise.com/champions-league/games/manchester-united-rb-leipzig-champions-league-2026-12-08-1500/picks",
+      "createdAt": "2026-12-07T17:23:11Z",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5937,
+      "league": "Champions League",
+      "event": "FC Barcelona vs Manchester City",
+      "startsAt": "2026-12-08T20:00:00Z",
+      "author": "Estevão Maximo",
+      "selection": "Over 3.5",
+      "rating": 3,
+      "odds": -120,
+      "market": "total",
+      "url": "https://www.pickswise.com/champions-league/games/fc-barcelona-manchester-city-champions-league-2026-12-08-1500/picks",
+      "createdAt": "2026-12-07T17:48:17Z",
+      "home": "FC Barcelona",
+      "away": "Manchester City",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5938,
+      "league": "Champions League",
+      "event": "Aston Villa vs Paris Saint-Germain",
+      "startsAt": "2026-12-08T20:00:00Z",
+      "author": "Estevão Maximo",
+      "selection": "Over 3",
+      "rating": 3,
+      "odds": -137,
+      "market": "total",
+      "url": "https://www.pickswise.com/champions-league/games/aston-villa-paris-saint-germain-champions-league-2026-12-08-1500/picks",
+      "createdAt": "2026-12-07T18:15:22Z",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5940,
+      "league": "Champions League",
+      "event": "SSC Napoli vs Club Brugge KV",
+      "startsAt": "2026-12-08T20:00:00Z",
+      "author": "Estevão Maximo",
+      "selection": "Double Chance - Club Brugge KV or Draw",
+      "rating": 2,
+      "odds": 103,
+      "market": "other",
+      "url": "https://www.pickswise.com/champions-league/games/ssc-napoli-club-brugge-kv-champions-league-2026-12-08-1500/picks",
+      "createdAt": "2026-12-07T18:55:36Z",
+      "home": "SSC Napoli",
+      "away": "Club Brugge KV",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5949,
+      "league": "College Basketball",
+      "event": "Alabama Crimson Tide vs Houston Cougars",
+      "startsAt": "2026-12-08T23:30:00Z",
+      "author": "Sam Avellone",
+      "selection": "Houston Cougars Over 84.5",
+      "rating": 5,
+      "odds": -115,
+      "market": "team-total",
+      "url": "https://www.pickswise.com/college-basketball/games/alabama-crimson-tide-houston-cougars-college-basketball-2026-12-08-1830/picks",
+      "createdAt": "2026-12-08T02:15:07Z",
+      "home": "Alabama Crimson Tide",
+      "away": "Houston Cougars",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5961,
+      "league": "NBA",
+      "event": "Atlanta Hawks vs Boston Celtics",
+      "startsAt": "2026-12-09T00:00:00Z",
+      "author": "Napier Montgomery",
+      "selection": "Moneyline - Atlanta Hawks",
+      "rating": 3,
+      "odds": 164,
+      "market": "moneyline",
+      "url": "https://www.pickswise.com/nba/games/atlanta-hawks-boston-celtics-nba-2026-12-08-1900/picks",
+      "createdAt": "2026-12-08T09:49:23Z",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5956,
+      "league": "NHL",
+      "event": "Winnipeg Jets vs Philadelphia Flyers",
+      "startsAt": "2026-12-09T00:00:00Z",
+      "author": "Tyler Mortimer",
+      "selection": "Moneyline - Winnipeg Jets",
+      "rating": 3,
+      "odds": -143,
+      "market": "moneyline",
+      "url": "https://www.pickswise.com/nhl/games/winnipeg-jets-philadelphia-flyers-nhl-2026-12-08-1900/picks",
+      "createdAt": "2026-12-08T06:13:13Z",
+      "home": "Winnipeg Jets",
+      "away": "Philadelphia Flyers",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5959,
+      "league": "College Basketball",
+      "event": "Connecticut Huskies vs Mississippi Valley State Delta Devils",
+      "startsAt": "2026-12-09T00:00:00Z",
+      "author": "Napier Montgomery",
+      "selection": "Spread - Mississippi Valley State Delta Devils +43.5",
+      "rating": 4,
+      "odds": -110,
+      "market": "spread",
+      "url": "https://www.pickswise.com/college-basketball/games/connecticut-huskies-mississippi-valley-state-delta-devils-college-basketball-2026-12-08-1900/picks",
+      "createdAt": "2026-12-08T09:26:10Z",
+      "home": "Connecticut Huskies",
+      "away": "Mississippi Valley State Delta Devils",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5960,
+      "league": "College Basketball",
+      "event": "Minnesota vs Illinois Fighting Illini",
+      "startsAt": "2026-12-09T00:00:00Z",
+      "author": "Napier Montgomery",
+      "selection": "Over 161.5",
+      "rating": 4,
+      "odds": -110,
+      "market": "total",
+      "url": "https://www.pickswise.com/college-basketball/games/minnesota-illinois-fighting-illini-college-basketball-2026-12-08-1900/picks",
+      "createdAt": "2026-12-08T09:34:58Z",
+      "home": "Minnesota",
+      "away": "Illinois Fighting Illini",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5957,
+      "league": "NHL",
+      "event": "Pittsburgh Penguins vs Chicago Blackhawks",
+      "startsAt": "2026-12-09T00:30:00Z",
+      "author": "Tyler Mortimer",
+      "selection": "3-Way ML - Pittsburgh Penguins",
+      "rating": 5,
+      "odds": -135,
+      "market": "other",
+      "url": "https://www.pickswise.com/nhl/games/pittsburgh-penguins-chicago-blackhawks-nhl-2026-12-08-1930/picks",
+      "createdAt": "2026-12-08T06:16:21Z",
+      "home": "Pittsburgh Penguins",
+      "away": "Chicago Blackhawks",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5962,
+      "league": "College Basketball",
+      "event": "Kentucky Wildcats vs Bryant University",
+      "startsAt": "2026-12-09T00:30:00Z",
+      "author": "Jason Fragomeni",
+      "selection": "Spread - Kentucky Wildcats -24.5",
+      "rating": 3,
+      "odds": -110,
+      "market": "spread",
+      "url": "https://www.pickswise.com/college-basketball/games/kentucky-wildcats-bryant-university-college-basketball-2026-12-08-1930/picks",
+      "createdAt": "2026-12-08T12:21:59Z",
+      "home": "Kentucky Wildcats",
+      "away": "Bryant University",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5951,
+      "league": "NHL",
+      "event": "Minnesota Wild vs Edmonton Oilers",
+      "startsAt": "2026-12-09T01:00:00Z",
+      "author": "Jon Yaremko",
+      "selection": "Over 6.5",
+      "rating": 3,
+      "odds": 115,
+      "market": "total",
+      "url": "https://www.pickswise.com/nhl/games/minnesota-wild-edmonton-oilers-nhl-2026-12-08-2000/picks",
+      "createdAt": "2026-12-08T03:32:43Z",
+      "home": "Minnesota Wild",
+      "away": "Edmonton Oilers",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5953,
+      "league": "NHL",
+      "event": "St. Louis Blues vs Colorado Avalanche",
+      "startsAt": "2026-12-09T01:00:00Z",
+      "author": "Connor Grootenhuis",
+      "selection": "Over 6",
+      "rating": 3,
+      "odds": -104,
+      "market": "total",
+      "url": "https://www.pickswise.com/nhl/games/st-louis-blues-colorado-avalanche-nhl-2026-12-08-2000/picks",
+      "createdAt": "2026-12-08T05:06:47Z",
+      "home": "St. Louis Blues",
+      "away": "Colorado Avalanche",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5954,
+      "league": "NHL",
+      "event": "Calgary Flames vs Nashville Predators",
+      "startsAt": "2026-12-09T01:00:00Z",
+      "author": "Connor Grootenhuis",
+      "selection": "Moneyline - Calgary Flames",
+      "rating": 3,
+      "odds": 130,
+      "market": "moneyline",
+      "url": "https://www.pickswise.com/nhl/games/calgary-flames-nashville-predators-nhl-2026-12-08-2000/picks",
+      "createdAt": "2026-12-08T05:27:25Z",
+      "home": "Calgary Flames",
+      "away": "Nashville Predators",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5952,
+      "league": "College Basketball",
+      "event": "Wisconsin Badgers vs Purdue Boilermakers",
+      "startsAt": "2026-12-09T02:00:00Z",
+      "author": "Robby Nardini",
+      "selection": "Under 139.5",
+      "rating": 3,
+      "odds": -113,
+      "market": "total",
+      "url": "https://www.pickswise.com/college-basketball/games/wisconsin-badgers-purdue-boilermakers-college-basketball-2026-12-08-2100/picks",
+      "createdAt": "2026-12-08T04:06:25Z",
+      "home": "Wisconsin Badgers",
+      "away": "Purdue Boilermakers",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5966,
+      "league": "College Basketball",
+      "event": "DePaul vs Maine Black Bears",
+      "startsAt": "2026-12-09T02:00:00Z",
+      "author": "Joe Williams",
+      "selection": "Under 132.5",
+      "rating": 3,
+      "odds": -108,
+      "market": "total",
+      "url": "https://www.pickswise.com/college-basketball/games/depaul-maine-black-bears-college-basketball-2026-12-08-2100/picks",
+      "createdAt": "2026-12-08T14:53:33Z",
+      "home": "DePaul",
+      "away": "Maine Black Bears",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5955,
+      "league": "College Basketball",
+      "event": "San Diego Toreros vs USC",
+      "startsAt": "2026-12-09T02:30:00Z",
+      "author": "Chad Hartsock",
+      "selection": "Spread - USC -10.5",
+      "rating": 3,
+      "odds": -115,
+      "market": "spread",
+      "url": "https://www.pickswise.com/college-basketball/games/san-diego-toreros-usc-college-basketball-2026-12-08-2130/picks",
+      "createdAt": "2026-12-08T05:54:33Z",
+      "home": "San Diego Toreros",
+      "away": "USC",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5946,
+      "league": "NBA",
+      "event": "Memphis Grizzlies vs San Antonio Spurs",
+      "startsAt": "2026-12-09T02:30:00Z",
+      "author": "Aaron Taylor",
+      "selection": "Over 219.5",
+      "rating": 4,
+      "odds": -110,
+      "market": "total",
+      "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-san-antonio-spurs-nba-2026-12-08-2130/picks",
+      "createdAt": "2026-12-07T21:44:51Z",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    },
+    {
+      "id": 5958,
+      "league": "NHL",
+      "event": "San Jose Sharks vs Seattle Kraken",
+      "startsAt": "2026-12-09T03:00:00Z",
+      "author": "Tyler Mortimer",
+      "selection": "Over 6.5",
+      "rating": 5,
+      "odds": -110,
+      "market": "total",
+      "url": "https://www.pickswise.com/nhl/games/san-jose-sharks-seattle-kraken-nhl-2026-12-08-2200/picks",
+      "createdAt": "2026-12-08T06:20:33Z",
+      "home": "San Jose Sharks",
+      "away": "Seattle Kraken",
+      "capturedAt": "2026-12-08T15:20:10.879Z",
+      "result": {
+        "state": "PENDING",
+        "detail": "Chưa diễn ra tại thời điểm thu thập"
+      }
+    }
+  ],
+  "notes": []
+}
